@@ -21,7 +21,7 @@ The local collection has 209 examples: 50 dinner, 54 activity, 50 treat and 55 e
 
 Local entries cite posted prices checked November 19, 2026; [DATA_SOURCES.md](DATA_SOURCES.md) records the evidence and assumptions. Each result separates the posted subtotal from estimated tax, optional tip/donation allowances, and excluded costs. Original ideas remain illustrative estimates. Neither is a live booking quote. Travel, parking, extra orders, unconfirmed fees, schedules, and availability need checking before a visit.
 
-Deployed application URL: pending Vercel import and verification.
+[Play Date Night MASH](https://datenightmash.vercel.app/)
 
 ## Run locally
 
